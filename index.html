@@ -3,40 +3,178 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fizz &amp; Mello &ndash; Coming soon</title>
-<meta name="description" content="Fizz &amp; Mello. Overthink. Underreact. Coming soon.">
+<title>Fizz &amp; Mello &ndash; Overthink. Underreact.</title>
+<meta name="description" content="Wordless animated comedy about adulting. Two roommates, two ways to survive it. New episodes on YouTube.">
 <meta name="theme-color" content="#fbf6ee">
 <link rel="canonical" href="https://fizzandmello.com/">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="manifest" href="site.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fizz &amp; Mello">
-<meta property="og:title" content="Fizz &amp; Mello &ndash; Coming soon">
-<meta property="og:description" content="Fizz &amp; Mello. Overthink. Underreact. Coming soon.">
+<meta property="og:title" content="Fizz &amp; Mello &ndash; Overthink. Underreact.">
+<meta property="og:description" content="Wordless animated comedy about adulting. Two roommates, two ways to survive it. New episodes on YouTube.">
 <meta property="og:url" content="https://fizzandmello.com/">
 <meta property="og:image" content="https://fizzandmello.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fizz and Mello in their living room, with the Fizz &amp; Mello logo">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.className+=' js';</script>
 </head>
 <body>
+
 <div class="top">
-<a href="./" aria-label="Fizz &amp; Mello home"><img src="img/logo.png" alt="Fizz &amp; Mello" width="273" height="36"></a>
-</div><header class="hero">
-<h1 style="position:absolute;left:-9999px">Fizz &amp; Mello</h1>
-<img class="avatar" src="img/profil.jpg" alt="Fizz and Mello, profile picture" width="160" height="160">
-<p class="tag"><span class="o">Overthink.</span><br><span class="u">Underreact.</span></p>
-<p class="sub">Our new home is almost ready. Come say hi on social in the meantime.</p>
-<p class="links"><a class="soon" href="https://www.instagram.com/fizzandmello">Instagram</a> <a class="soon" href="https://www.facebook.com/fizzandmello">Facebook</a> <a class="soon" href="https://www.youtube.com/@fizzandmello">YouTube</a> <a class="soon" href="https://www.tiktok.com/@fizzandmello">TikTok</a></p>
-</header><footer>
-<div class="wrap">
-<p><a href="imprint/">Imprint</a> &middot; <a href="privacy/">Privacy</a> &middot; <a href="mailto:hello@fizzandmello.com">Say hi: hello@fizzandmello.com</a></p>
+  <a class="logo" href="./" aria-label="Fizz &amp; Mello home"><img src="img/logo.png" alt="Fizz &amp; Mello" width="273" height="36"></a>
+  <nav class="social" aria-label="Social media">
+    <a href="https://www.youtube.com/@fizzandmello">YouTube</a>
+    <a href="https://www.instagram.com/fizzandmello">Instagram</a>
+    <a href="https://www.facebook.com/fizzandmello">Facebook</a>
+    <a href="https://www.tiktok.com/@fizzandmello">TikTok</a>
+  </nav>
 </div>
+
+<header class="hero">
+  <div class="intro">
+    <h1 class="sr">Fizz &amp; Mello</h1>
+    <img class="avatar" src="img/profil.jpg" alt="Fizz and Mello, profile picture" width="160" height="160">
+    <p class="tag"><span class="o">Overthink.</span><br><span class="u">Underreact.</span></p>
+    <div class="latest" id="latest">
+      <!-- LATEST-VIDEO:START (build.py ersetzt alles bis ENDE: <a class="tile" href="https://www.youtube.com/watch?v=ID"><img src="Vorschaubild" alt="Latest video: TITEL"><span class="t">TITEL</span></a>; vor 30.11. abends Platzhalter) -->
+      <a class="tile" href="https://www.youtube.com/shorts/FmisgdJQalQ"><img src="img/yt-s15.jpg" alt="Video: First snow!" width="394" height="700"><span class="t">First snow!</span></a>
+      <!-- LATEST-VIDEO:END -->
+      <div class="ltxt">
+        <p class="lab">Latest video</p>
+        <p class="ltitle">First snow!</p>
+        <a class="btn" href="https://www.youtube.com/@fizzandmello">Watch on YouTube</a>
+      </div>
+    </div>
+  </div>
+  <div class="pic" id="duo" aria-label="Fizz and Mello">
+    <img class="on" src="img/duo1.jpg" alt="Fizz and Mello wrapped in fairy lights" width="394" height="700">
+    <img src="img/duo2.jpg" alt="Mello sips tea while Fizz snuggles into his cardigan" width="394" height="700">
+    <img src="img/duo3.jpg" alt="Fizz cuddled into Mello's cardigan, looking up" width="394" height="700">
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="meet">
+  <h2>Meet the duo</h2>
+  <div class="cards">
+    <article class="card fizz rv">
+      <div class="trio">
+        <img loading="lazy" src="img/fizz3_links_V2.jpg" alt="Fizz under a blanket, wide-eyed" width="517" height="700">
+        <img loading="lazy" src="img/fizz2_mitte.jpg" alt="Fizz laughing in a shower of confetti" width="216" height="302">
+        <img loading="lazy" src="img/fizz1.jpg" alt="Fizz on a step stool in the kitchen" width="394" height="700">
+      </div>
+      <div class="nm"><img src="img/icon-fizz.png" alt="" width="56" height="56"><h3>Fizz</h3></div>
+      <p class="line">Energy: always on.</p>
+      <div class="stats"><div class="stat"><span class="sl">Energy</span><span class="bar" role="img" aria-label="Energy: 100 of 100"><i style="--w:100%;width:100%"></i></span></div><div class="stat"><span class="sl">Planning</span><span class="bar" role="img" aria-label="Planning: 100 of 100"><i style="--w:100%;width:100%"></i></span></div><div class="stat"><span class="sl">Patience</span><span class="bar" role="img" aria-label="Patience: 2 of 100"><i style="--w:2%;width:2%"></i></span></div></div>
+      <dl class="bio"><dt>Favourite thing</dt><dd>a plan</dd><dt>Biggest fear</dt><dd>Mello&rsquo;s &ldquo;five more minutes&rdquo;</dd><dt>Motto</dt><dd>&ldquo;Let&rsquo;s go!&rdquo;</dd></dl>
+    </article>
+    <article class="card mello rv">
+      <div class="trio">
+        <img loading="lazy" src="img/mello3.jpg" alt="Mello in the snow holding a mug" width="394" height="700">
+        <img loading="lazy" src="img/mello2_mitte.jpg" alt="Mello floating in a pool with a cup" width="236" height="330">
+        <img loading="lazy" src="img/mello1.jpg" alt="Mello by the Christmas tree with star cookies" width="394" height="700">
+      </div>
+      <div class="nm"><img src="img/icon-mello.png" alt="" width="56" height="56"><h3>Mello</h3></div>
+      <p class="line">Energy: loading&hellip;</p>
+      <div class="stats"><div class="stat"><span class="sl">Energy</span><span class="bar" role="img" aria-label="Energy: 3 of 100"><i style="--w:3%;width:3%"></i></span></div><div class="stat"><span class="sl">Chill</span><span class="bar" role="img" aria-label="Chill: 100 of 100"><i style="--w:100%;width:100%"></i></span></div><div class="stat"><span class="sl">Nap skills</span><span class="bar" role="img" aria-label="Nap skills: 100 of 100"><i style="--w:100%;width:100%"></i></span></div></div>
+      <dl class="bio"><dt>Favourite thing</dt><dd>tea. Then a blanket. Then more tea.</dd><dt>Biggest fear</dt><dd>alarm clocks</dd><dt>Motto</dt><dd>&ldquo;Later.&rdquo;</dd></dl>
+    </article>
+  </div>
+</section>
+
+<section id="ways" class="band">
+  <h2>Two ways to survive adulting.</h2>
+  <div class="car" id="car" role="region" aria-roledescription="carousel" aria-label="Fizz and Mello compared" tabindex="0">
+    <figure class="slide"><img loading="lazy" src="img/vc1.jpg" alt="Fizz has a plan. Mello has tea." width="560" height="700"></figure>
+    <figure class="slide"><img loading="lazy" src="img/vc2.jpg" alt="Always prepared. Always relaxed." width="560" height="700"></figure>
+    <figure class="slide"><img loading="lazy" src="img/vc3.jpg" alt="Speed: hop. Speed: sloth." width="560" height="700"></figure>
+    <figure class="slide"><img loading="lazy" src="img/vc4.jpg" alt="Fizz wants a backup plan, Mello wants tea. Which team are you?" width="560" height="700"></figure>
+  </div>
+  <div class="dots" id="dots" aria-label="Choose slide"></div>
+  <p class="pick" id="pick" hidden><a href="#new">Team Fizz or Team Mello? See them on YouTube &darr;</a></p>
+</section>
+
+<section id="new">
+  <h2>More on YouTube</h2>
+  <!-- NEW-ON-YOUTUBE:START (build.py ersetzt alles bis ENDE; vor 30.11. abends Platzhalter) -->
+  <div class="tiles">
+    <a class="tile" href="https://www.youtube.com/shorts/FmisgdJQalQ"><img src="img/yt-s15.jpg" alt="Video: First snow!" width="394" height="700" loading="lazy"><span class="t">First snow!</span></a>
+    <a class="tile" href="https://www.youtube.com/shorts/4aCzy8NR9U4"><img src="img/yt-e011.jpg" alt="Video: Lights out at 10. Definitely." width="394" height="700" loading="lazy"><span class="t">Lights out at 10. Definitely.</span></a>
+    <a class="tile" href="https://www.youtube.com/shorts/zEJ4T5iFcT0"><img src="img/yt-e001.jpg" alt="Video: Power cut. Only one of us was ready." width="394" height="700" loading="lazy"><span class="t">Power cut. Only one of us was ready.</span></a>
+  </div>
+  <!-- NEW-ON-YOUTUBE:END -->
+  <p class="sub"><a class="btn" href="https://www.youtube.com/@fizzandmello">Watch on YouTube</a> <a class="small" href="https://www.instagram.com/fizzandmello">Follow on Instagram</a></p>
+  <p class="note">Tiles open YouTube. Nothing is loaded from Google until you click.</p>
+</section>
+
+<section id="mail">
+  <div class="mailbox">
+    <p class="mt">Get new episodes by mail &ndash; coming soon</p>
+    <p class="note">No sign-up yet. Nothing is collected.</p>
+  </div>
+</section>
+
+<section id="hi">
+  <h2>Say hi</h2>
+  <p><a href="mailto:hello@fizzandmello.com">hello@fizzandmello.com</a></p>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="links"><a href="https://www.youtube.com/@fizzandmello">YouTube</a><a href="https://www.instagram.com/fizzandmello">Instagram</a><a href="https://www.facebook.com/fizzandmello">Facebook</a><a href="https://www.tiktok.com/@fizzandmello">TikTok</a></p>
+    <p><a href="imprint/">Imprint</a> &middot; <a href="privacy/">Privacy</a></p>
+  </div>
 </footer>
+
+<script>
+(function(){
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Duo: sanfte Ueberblendung alle 4 s (bei "Bewegung reduzieren": nur Bild 1) */
+  var imgs=document.querySelectorAll('#duo img'),i=0;
+  if(!reduce&&imgs.length>1){
+    setInterval(function(){imgs[i].classList.remove('on');i=(i+1)%imgs.length;imgs[i].classList.add('on');},4000);
+  }
+
+  /* Einblenden beim Scrollen */
+  var rv=document.querySelectorAll('.rv,.band .car,#new .tiles');
+  if(reduce||!('IntersectionObserver' in window)){
+    document.documentElement.className+=' static';
+  }else{
+    rv.forEach(function(e){e.classList.add('rv')});
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.15});
+    rv.forEach(function(e){io.observe(e)});
+  }
+
+  /* Carousel: wischbar, Punkte, kein Auto-Wechsel */
+  var car=document.getElementById('car'),dots=document.getElementById('dots'),pick=document.getElementById('pick');
+  var sl=car.querySelectorAll('.slide');
+  sl.forEach(function(s,n){
+    var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Slide '+(n+1)+' of '+sl.length);
+    b.addEventListener('click',function(){car.scrollTo({left:s.offsetLeft-car.offsetLeft-(parseFloat(getComputedStyle(car).paddingLeft)||0),behavior:reduce?'auto':'smooth'});});
+    dots.appendChild(b);
+  });
+  var db=dots.querySelectorAll('button');
+  function upd(){
+    var c=car.scrollLeft+car.clientWidth/2,best=0,bd=1e9;
+    sl.forEach(function(s,n){var m=s.offsetLeft-car.offsetLeft+s.offsetWidth/2,d=Math.abs(m-c);if(d<bd){bd=d;best=n;}});
+    if(car.scrollLeft+car.clientWidth>=car.scrollWidth-4)best=sl.length-1;
+    db.forEach(function(b,n){b.classList.toggle('on',n===best);b.setAttribute('aria-current',n===best?'true':'false');});
+    pick.hidden=best!==sl.length-1;
+  }
+  car.addEventListener('scroll',function(){window.requestAnimationFrame(upd)},{passive:true});
+  window.addEventListener('resize',upd);upd();
+
+})();
+</script>
 </body>
 </html>
