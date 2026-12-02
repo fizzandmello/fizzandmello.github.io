@@ -1,0 +1,30 @@
+name: Update video tiles
+on:
+  schedule:
+    - cron: "17 5 * * *"   # daily ~06:17 Vienna
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pages: write
+concurrency: update-video-tiles
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_videos.py
+      - name: Commit if changed
+        id: c
+        run: |
+          git add -A index.html img
+          if git diff --cached --quiet; then echo "changed=no" >> $GITHUB_OUTPUT; exit 0; fi
+          git config user.name "fizzandmello-bot"
+          git config user.email "team@fizzandmello.com"
+          git commit -m "Auto: update video tiles"
+          git push
+          echo "changed=yes" >> $GITHUB_OUTPUT
+      - name: Rebuild Pages
+        if: steps.c.outputs.changed == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
